@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر ستايل - متجرك الإلكتروني المفضل</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="top-bar">
+            <div class="container">
+                <p>🚚 شحن مجاني للطلبات فوق 200 ريال | 🎁 خصم 20% على أول طلب</p>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="header-wrapper">
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>متجر ستايل</span>
+                    </a>
+                    
+                    <nav class="main-nav" id="mainNav">
+                        <ul class="nav-list">
+                            <li><a href="index.html" class="active">الرئيسية</a></li>
+                            <li><a href="index.html#products">المنتجات</a></li>
+                            <li><a href="about.html">من نحن</a></li>
+                            <li><a href="contact.html">تواصل معنا</a></li>
+                        </ul>
+                    </nav>
+                    
+                    <div class="header-actions">
+                        <button class="action-btn" id="searchBtn" aria-label="بحث">
+                            <i class="fas fa-search"></i>
+                        </button>
+                        <button class="action-btn" id="themeToggle" aria-label="تبديل الوضع">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                        <a href="#" class="action-btn cart-btn" aria-label="سلة التسوق">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">3</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-container">
+            <button class="close-search" id="closeSearch">
+                <i class="fas fa-times"></i>
+            </button>
+            <input type="text" placeholder="ابحث عن منتجاتك المفضلة..." id="searchInput">
+            <button class="search-submit"><i class="fas fa-search"></i></button>
+        </div>
+    </div>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+        <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600&auto=format&fit=crop');">
+            <div class="slide-content">
+                <h1>تشكيلة جديدة 2024</h1>
+                <p>اكتشف أحدث صيحات الموضة بأسعار مميزة</p>
+                <a href="#products" class="btn btn-primary">تسوق الآن</a>
+            </div>
+        </div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1600&auto=format&fit=crop');">
+            <div class="slide-content">
+                <h1>خصومات تصل 50%</h1>
+                <p>على جميع المنتجات الإلكترونية لفترة محدودة</p>
+                <a href="#products" class="btn btn-primary">اكتشف العروض</a>
+            </div>
+        </div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1445205170230-053b83016050?w=1600&auto=format&fit=crop');">
+            <div class="slide-content">
+                <h1>أزياء العيد</h1>
+                <p>تألقي بأجمل الإطلالات في العيد</p>
+                <a href="#products" class="btn btn-primary">تسوقي الآن</a>
+            </div>
+        </div>
+        
+        <div class="slider-controls">
+            <button class="slider-btn prev" id="prevSlide"><i class="fas fa-chevron-right"></i></button>
+            <div class="slider-dots" id="sliderDots"></div>
+            <button class="slider-btn next" id="nextSlide"><i class="fas fa-chevron-left"></i></button>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-truck"></i>
+                    <h3>شحن سريع</h3>
+                    <p>توصيل خلال 2-5 أيام عمل</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>دفع آمن</h3>
+                    <p>حماية كاملة لبياناتك</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-undo"></i>
+                    <h3>إرجاع سهل</h3>
+                    <p>استرجاع خلال 14 يوم</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-headset"></i>
+                    <h3>دعم 24/7</h3>
+                    <p>خدمة عملاء على مدار الساعة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">منتجات مميزة</h2>
+                <p class="section-subtitle">اختر من أحدث المنتجات المضافة</p>
+            </div>
+            
+            <div class="products-filter">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="fashion">أزياء</button>
+                <button class="filter-btn" data-filter="electronics">إلكترونيات</button>
+                <button class="filter-btn" data-filter="home">منزل</button>
+                <button class="filter-btn" data-filter="beauty">جمال</button>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="fashion">
+                    <div class="product-badge">جديد</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&auto=format&fit=crop" alt="تيشيرت">
+                        <div class="product-actions">
+                            <button class="action-icon" title="أضف للمفضلة"><i class="far fa-heart"></i></button>
+                            <a href="product.html" class="action-icon" title="عرض سريع"><i class="far fa-eye"></i></a>
+                            <button class="action-icon" title="أضف للسلة"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">أزياء</span>
+                        <h3 class="product-title"><a href="product.html">تيشيرت قطني عالي الجودة</a></h3>
+                        <div class="product-price">
+                            <span class="current-price">89 ريال</span>
+                            <span class="old-price">120 ريال</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="electronics">
+                    <div class="product-badge sale">خصم 20%</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&auto=format&fit=crop" alt="سماعات">
+                        <div class="product-actions">
+                            <button class="action-icon"><i class="far fa-heart"></i></button>
+                            <a href="product.html" class="action-icon"><i class="far fa-eye"></i></a>
+                            <button class="action-icon"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">إلكترونيات</span>
+                        <h3 class="product-title"><a href="product.html">سماعات لاسلكية فاخرة</a></h3>
+                        <div class="product-price">
+                            <span class="current-price">299 ريال</span>
+                            <span class="old-price">375 ريال</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="home">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&auto=format&fit=crop" alt="كنبة">
+                        <div class="product-actions">
+                            <button class="action-icon"><i class="far fa-heart"></i></button>
+                            <a href="product.html" class="action-icon"><i class="far fa-eye"></i></a>
+                            <button class="action-icon"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">منزل</span>
+                        <h3 class="product-title"><a href="product.html">كنبة مريحة 3 مقاعد</a></h3>
+                        <div class="product-price">
+                            <span class="current-price">1,299 ريال</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="beauty">
+                    <div class="product-badge">الأكثر مبيعاً</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&auto=format&fit=crop" alt="مستحضرات">
+                        <div class="product-actions">
+                            <button class="action-icon"><i class="far fa-heart"></i></button>
+                            <a href="product.html" class="action-icon"><i class="far fa-eye"></i></a>
+                            <button class="action-icon"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">جمال</span>
+                        <h3 class="product-title"><a href="product.html">مجموعة عناية بالبشرة</a></h3>
+                        <div class="product-price">
+                            <span class="current-price">199 ريال</span>
+                            <span class="old-price">250 ريال</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="fashion">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&auto=format&fit=crop" alt="حذاء">
+                        <div class="product-actions">
+                            <button class="action-icon"><i class="far fa-heart"></i></button>
+                            <a href="product.html" class="action-icon"><i class="far fa-eye"></i></a>
+                            <button class="action-icon"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">أزياء</span>
+                        <h3 class="product-title"><a href="product.html">حذاء رياضي أحمر</a></h3>
+                        <div class="product-price">
+                            <span class="current-price">349 ريال</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.6)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="electronics">
+                    <div class="product-badge sale">خصم 15%</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&auto=format&fit=crop" alt="ساعة">
+                        <div class="product-actions">
+                            <button class="action-icon"><i class="far fa-heart"></i></button>
+                            <a href="product.html" class="action-icon"><i class="far fa-eye"></i></a>
+                            <button class="action-icon"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">إلكترونيات</span>
+                        <h3 class="product-title"><a href="product.html">ساعة ذكية متعددة الوظائف</a></h3>
+                        <div class="product-price">
+                            <span class="current-price">449 ريال</span>
+                            <span class="old-price">529 ريال</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.2)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" data-category="home">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&auto=format&fit=crop" alt="كرسي">
+                        <div class="product-actions">
+                            <button class="action-icon"><i class="far fa-heart"></i></button>
+                            <a href="product.html" class="action-icon"><i class="far fa-eye"></i></a>
+                            <button class="action-icon"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">منزل</span>
+                        <h3 class="product-title"><a href="product.html">كرسي مريح للقراءة</a></h3>
+                        <div class="product-price">
+                            <span class="current-price">599 ريال</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card" data-category="beauty">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=400&auto=format&fit=crop" alt="عطر">
+                        <div class="product-actions">
+                            <button class="action-icon"><i class="far fa-heart"></i></button>
+                            <a href="product.html" class="action-icon"><i class="far fa-eye"></i></a>
+                            <button class="action-icon"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">جمال</span>
+                        <h3 class="product-title"><a href="product.html">عطر فاخر 100مل</a></h3>
+                        <div class="product-price">
+                            <span class="current-price">399 ريال</span>
+                            <span class="old-price">499 ريال</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.7)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#" class="btn btn-secondary">عرض جميع المنتجات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Banner -->
+    <section class="offers-banner">
+        <div class="container">
+            <div class="offer-card">
+                <div class="offer-content">
+                    <span class="offer-tag">عرض محدود</span>
+                    <h2>خصم 30% على الإلكترونيات</h2>
+                    <p>استخدم كود: TECH30</p>
+                    <a href="#" class="btn btn-white">تسوق الآن</a>
+                </div>
+                <div class="offer-image">
+                    <img src="https://images.unsplash.com/photo-1498049860654-af1a5c5668ba?w=600&auto=format&fit=crop" alt="عرض">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">آراء عملائنا</h2>
+                <p class="section-subtitle">نفتخر بثقة عملائنا الكرام</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"تجربة تسوق رائعة! المنتجات ذات جودة عالية والتوصيل كان سريع جداً. أنصح الجميع بالتسوق من هنا."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop" alt="عميل">
+                        <div>
+                            <h4>نورة السالم</h4>
+                            <span>مشتقة دائمة</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"خدمة عملاء ممتازة وساعدوني في اختيار المنتج المناسب. سأعود للشراء مرة أخرى بالتأكيد."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop" alt="عميل">
+                        <div>
+                            <h4>محمد العلي</h4>
+                            <span>عميل مميز</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"أسعار منافسة وجودة لا مثيل لها. عروضهم دائماً تفاجئني. متجر موثوق 100%."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&auto=format&fit=crop" alt="عميل">
+                        <div>
+                            <h4>سارة أحمد</h4>
+                            <span>مشتريات متكررة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>اشترك في نشرتنا البريدية</h2>
+                <p>احصل على أحدث العروض والخصومات مباشرة إلى بريدك</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                    <button type="submit" class="btn btn-primary">اشترك الآن</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>متجر ستايل</span>
+                    </a>
+                    <p>وجهتك الأولى للتسوق الإلكتروني في المملكة. نقدم منتجات عالية الجودة بأسعار مميزة مع خدمة توصيل سريعة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-snapchat-ghost"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>الأقسام</h4>
+                    <ul>
+                        <li><a href="#">أزياء</a></li>
+                        <li><a href="#">إلكترونيات</a></li>
+                        <li><a href="#">منزل</a></li>
+                        <li><a href="#">جمال</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>تواصل معنا</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</li>
+                        <li><i class="fas fa-phone"></i> 9200XXXXX</li>
+                        <li><i class="fas fa-envelope"></i> info@stylestore.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 متجر ستايل. جميع الحقوق محفوظة.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">تمت الإضافة بنجاح!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

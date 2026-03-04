@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تيشيرت قطني عالي الجودة - متجر ستايل</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="top-bar">
+            <div class="container">
+                <p>🚚 شحن مجاني للطلبات فوق 200 ريال | 🎁 خصم 20% على أول طلب</p>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="header-wrapper">
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>متجر ستايل</span>
+                    </a>
+                    
+                    <nav class="main-nav" id="mainNav">
+                        <ul class="nav-list">
+                            <li><a href="index.html">الرئيسية</a></li>
+                            <li><a href="index.html#products">المنتجات</a></li>
+                            <li><a href="about.html">من نحن</a></li>
+                            <li><a href="contact.html">تواصل معنا</a></li>
+                        </ul>
+                    </nav>
+                    
+                    <div class="header-actions">
+                        <button class="action-btn" id="searchBtn" aria-label="بحث">
+                            <i class="fas fa-search"></i>
+                        </button>
+                        <button class="action-btn" id="themeToggle" aria-label="تبديل الوضع">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                        <a href="#" class="action-btn cart-btn" aria-label="سلة التسوق">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">3</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-container">
+            <button class="close-search" id="closeSearch">
+                <i class="fas fa-times"></i>
+            </button>
+            <input type="text" placeholder="ابحث عن منتجاتك المفضلة..." id="searchInput">
+            <button class="search-submit"><i class="fas fa-search"></i></button>
+        </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><i class="fas fa-chevron-left"></i></li>
+                <li><a href="#">أزياء</a></li>
+                <li><i class="fas fa-chevron-left"></i></li>
+                <li>تيشيرت قطني عالي الجودة</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Product Details -->
+    <section class="product-details">
+        <div class="container">
+            <div class="product-details-grid">
+                <!-- Product Images -->
+                <div class="product-images">
+                    <div class="main-image">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&auto=format&fit=crop" alt="تيشيرت" id="mainImage">
+                        <div class="image-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=150&auto=format&fit=crop" class="thumb active" onclick="changeImage(this)">
+                        <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=150&auto=format&fit=crop" class="thumb" onclick="changeImage(this)">
+                        <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?w=150&auto=format&fit=crop" class="thumb" onclick="changeImage(this)">
+                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=150&auto=format&fit=crop" class="thumb" onclick="changeImage(this)">
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info-details">
+                    <span class="product-category-tag">أزياء رجالية</span>
+                    <h1 class="product-title-large">تيشيرت قطني عالي الجودة</h1>
+                    
+                    <div class="product-meta">
+                        <div class="product-rating-large">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5 (128 تقييم)</span>
+                        </div>
+                        <span class="product-sku">رمز المنتج: #TSH-001</span>
+                    </div>
+
+                    <div class="product-price-large">
+                        <span class="current-price-large">89 ريال</span>
+                        <span class="old-price-large">120 ريال</span>
+                        <span class="discount-badge">خصم 26%</span>
+                    </div>
+
+                    <p class="product-description">
+                        تيشيرت مصنوع من أ finest cotton 100%، مريح ومناسب للاستخدام اليومي. يتميز بقصة عصرية وألوان ثابتة لا تبهت مع الغسيل. متوفر بألوان متعددة تناسب جميع الأذواق.
+                    </p>
+
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>المقاس:</label>
+                            <div class="size-options">
+                                <button class="size-btn">S</button>
+                                <button class="size-btn active">M</button>
+                                <button class="size-btn">L</button>
+                                <button class="size-btn">XL</button>
+                                <button class="size-btn">XXL</button>
+                            </div>
+                        </div>
+
+                        <div class="option-group">
+                            <label>اللون:</label>
+                            <div class="color-options">
+                                <button class="color-btn active" style="background-color: #000;" title="أسود"></button>
+                                <button class="color-btn" style="background-color: #fff; border: 2px solid #ddd;" title="أبيض"></button>
+                                <button class="color-btn" style="background-color: #1e40af;" title="أزرق"></button>
+                                <button class="color-btn" style="background-color: #dc2626;" title="أحمر"></button>
+                                <button class="color-btn" style="background-color: #16a34a;" title="أخضر"></button>
+                            </div>
+                        </div>
+
+                        <div class="option-group">
+                            <label>الكمية:</label>
+                            <div class="quantity-selector">
+                                <button class="qty-btn" onclick="decreaseQty()">-</button>
+                                <input type="number" value="1" min="1" max="10" id="quantity">
+                                <button class="qty-btn" onclick="increaseQty()">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-actions-large">
+                        <button class="btn btn-primary btn-large" onclick="addToCart()">
+                            <i class="fas fa-shopping-cart"></i>
+                            أضف للسلة
+                        </button>
+                        <button class="btn btn-secondary btn-large">
+                            <i class="far fa-heart"></i>
+                            أضف للمفضلة
+                        </button>
+                    </div>
+
+                    <div class="product-services">
+                        <div class="service-item">
+                            <i class="fas fa-truck"></i>
+                            <span>شحن مجاني للطلبات فوق 200 ريال</span>
+                        </div>
+                        <div class="service-item">
+                            <i class="fas fa-undo"></i>
+                            <span>إرجاع مجاني خلال 14 يوم</span>
+                        </div>
+                        <div class="service-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>ضمان جودة المنتج</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Tabs -->
+    <section class="product-tabs-section">
+        <div class="container">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab(event, 'description')">الوصف</button>
+                <button class="tab-btn" onclick="openTab(event, 'specs')">المواصفات</button>
+                <button class="tab-btn" onclick="openTab(event, 'reviews')">المراجعات (128)</button>
+            </div>
+
+            <div id="description" class="tab-content active">
+                <h3>وصف المنتج</h3>
+                <p>تيشيرت عالي الجودة مصنوع من القطن 100% الطبيعي، مثالي للاستخدام اليومي. يتميز بخامة ناعمة على البشرة وقصة مريحة تناسب جميع الأجسام.</p>
+                <ul>
+                    <li>100% قطن طبيعي</li>
+                    <li>قصة عصرية Regular Fit</li>
+                    <li>ألوان ثابتة ومقاومة للبهتان</li>
+                    <li>قابل للغسيل في الغسالة</li>
+                    <li>متوفر بمقاسات من S إلى XXL</li>
+                </ul>
+            </div>
+
+            <div id="specs" class="tab-content">
+                <h3>مواصفات المنتج</h3>
+                <table class="specs-table">
+                    <tr>
+                        <td>المادة</td>
+                        <td>100% قطن</td>
+                    </tr>
+                    <tr>
+                        <td>الوزن</td>
+                        <td>180 جرام/م²</td>
+                    </tr>
+                    <tr>
+                        <td>القصة</td>
+                        <td>Regular Fit</td>
+                    </tr>
+                    <tr>
+                        <td>العناية</td>
+                        <td>غسيل بارد، عدم استخدام الكي المباشر</td>
+                    </tr>
+                    <tr>
+                        <td>بلد الصنع</td>
+                        <td>المملكة العربية السعودية</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div id="reviews" class="tab-content">
+                <h3>تقييمات العملاء</h3>
+                <div class="reviews-summary">
+                    <div class="average-rating">
+                        <span class="big-rating">4.5</span>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span>128 تقييم</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2 class="section-title">منتجات مشابهة</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=400&auto=format&fit=crop" alt="تيشيرت">
+                        <div class="product-actions">
+                            <button class="action-icon"><i class="far fa-heart"></i></button>
+                            <a href="product.html" class="action-icon"><i class="far fa-eye"></i></a>
+                            <button class="action-icon"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">أزياء</span>
+                        <h3 class="product-title"><a href="product.html">تيشيرت بولو أنيق</a></h3>
+                        <div class="product-price">
+                            <span class="current-price">129 ريال</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&auto=format&fit=crop" alt="تيشيرت">
+                        <div class="product-actions">
+                            <button class="action-icon"><i class="far fa-heart"></i></button>
+                            <a href="product.html" class="action-icon"><i class="far fa-eye"></i></a>
+                            <button class="action-icon"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">أزياء</span>
+                        <h3 class="product-title"><a href="product.html">تيشيرت مطبوع عصري</a></h3>
+                        <div class="product-price">
+                            <span class="current-price">99 ريال</span>
+                            <span class="old-price">149 ريال</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&auto=format&fit=crop" alt="تيشيرت">
+                        <div class="product-actions">
+                            <button class="action-icon"><i class="far fa-heart"></i></button>
+                            <a href="product.html" class="action-icon"><i class="far fa-eye"></i></a>
+                            <button class="action-icon"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">أزياء</span>
+                        <h3 class="product-title"><a href="product.html">تيشيرت رياضي</a></h3>
+                        <div class="product-price">
+                            <span class="current-price">79 ريال</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?w=400&auto=format&fit=crop" alt="تيشيرت">
+                        <div class="product-actions">
+                            <button class="action-icon"><i class="far fa-heart"></i></button>
+                            <a href="product.html" class="action-icon"><i class="far fa-eye"></i></a>
+                            <button class="action-icon"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">أزياء</span>
+                        <h3 class="product-title"><a href="product.html">تيشيرت كاجوال</a></h3>
+                        <div class="product-price">
+                            <span class="current-price">109 ريال</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>متجر ستايل</span>
+                    </a>
+                    <p>وجهتك الأولى للتسوق الإلكتروني في المملكة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-snapchat-ghost"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>الأقسام</h4>
+                    <ul>
+                        <li><a href="#">أزياء</a></li>
+                        <li><a href="#">إلكترونيات</a></li>
+                        <li><a href="#">منزل</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>تواصل معنا</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> الرياض، السعودية</li>
+                        <li><i class="fas fa-phone"></i> 9200XXXXX</li>
+                        <li><i class="fas fa-envelope"></i> info@stylestore.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 متجر ستايل. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">تمت الإضافة للسلة!</span>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Product page specific functions
+        function changeImage(thumbnail) {
+            document.querySelectorAll('.thumb').forEach(t => t.classList.remove('active'));
+            thumbnail.classList.add('active');
+            document.getElementById('mainImage').src = thumbnail.src.replace('w=150', 'w=600');
+        }
+
+        function increaseQty() {
+            const input = document.getElementById('quantity');
+            if (input.value < 10) input.value++;
+        }
+
+        function decreaseQty() {
+            const input = document.getElementById('quantity');
+            if (input.value > 1) input.value--;
+        }
+
+        function openTab(evt, tabName) {
+            const tabContents = document.getElementsByClassName('tab-content');
+            for (let i = 0; i < tabContents.length; i++) {
+                tabContents[i].classList.remove('active');
+            }
+            
+            const tabBtns = document.getElementsByClassName('tab-btn');
+            for (let i = 0; i < tabBtns.length; i++) {
+                tabBtns[i].classList.remove('active');
+            }
+            
+            document.getElementById(tabName).classList.add('active');
+            evt.currentTarget.classList.add('active');
+        }
+
+        function addToCart() {
+            showToast('تمت إضافة المنتج للسلة بنجاح!');
+        }
+
+        // Size selection
+        document.querySelectorAll('.size-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Color selection
+        document.querySelectorAll('.color-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.color-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن - متجر ستايل</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="top-bar">
+            <div class="container">
+                <p>🚚 شحن مجاني للطلبات فوق 200 ريال | 🎁 خصم 20% على أول طلب</p>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="header-wrapper">
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>متجر ستايل</span>
+                    </a>
+                    
+                    <nav class="main-nav" id="mainNav">
+                        <ul class="nav-list">
+                            <li><a href="index.html">الرئيسية</a></li>
+                            <li><a href="index.html#products">المنتجات</a></li>
+                            <li><a href="about.html" class="active">من نحن</a></li>
+                            <li><a href="contact.html">تواصل معنا</a></li>
+                        </ul>
+                    </nav>
+                    
+                    <div class="header-actions">
+                        <button class="action-btn" id="searchBtn" aria-label="بحث">
+                            <i class="fas fa-search"></i>
+                        </button>
+                        <button class="action-btn" id="themeToggle" aria-label="تبديل الوضع">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                        <a href="#" class="action-btn cart-btn" aria-label="سلة التسوق">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">3</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-container">
+            <button class="close-search" id="closeSearch">
+                <i class="fas fa-times"></i>
+            </button>
+            <input type="text" placeholder="ابحث عن منتجاتك المفضلة..." id="searchInput">
+            <button class="search-submit"><i class="fas fa-search"></i></button>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>من نحن</h1>
+            <nav class="breadcrumb">
+                <a href="index.html">الرئيسية</a>
+                <i class="fas fa-chevron-left"></i>
+                <span>من نحن</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&auto=format&fit=crop" alt="فريق العمل">
+                    <div class="experience-badge">
+                        <span class="years">10+</span>
+                        <span>سنوات خبرة</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">قصتنا</span>
+                    <h2>نحن نقدم تجربة تسوق فريدة</h2>
+                    <p>متجر ستايل انطلق في عام 2014 بهدف تقديم منتجات عالية الجودة بأسعار منافسة للعملاء في المملكة العربية السعودية. نؤمن بأن التسوق الإلكتروني يجب أن يكون تجربة ممتعة وآمنة.</p>
+                    <p>نختار منتجاتنا بعناية فائقة من أفضل الموردين حول العالم، ونحرص على تقديم خدمة عملاء استثنائية تلبي توقعات عملائنا الكرام.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>منتجات أصلية 100%</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>شحن سريع لجميع المناطق</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>دعم فني على مدار الساعة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <i class="fas fa-users"></i>
+                    <span class="stat-number" data-target="50000">0</span>
+                    <span class="stat-label">عميل سعيد</span>
+                </div>
+                <div class="stat-box">
+                    <i class="fas fa-box"></i>
+                    <span class="stat-number" data-target="15000">0</span>
+                    <span class="stat-label">منتج متوفر</span>
+                </div>
+                <div class="stat-box">
+                    <i class="fas fa-shipping-fast"></i>
+                    <span class="stat-number" data-target="100000">0</span>
+                    <span class="stat-label">طلب تم توصيله</span>
+                </div>
+                <div class="stat-box">
+                    <i class="fas fa-star"></i>
+                    <span class="stat-number" data-target="98">0</span>
+                    <span class="stat-label">% نسبة الرضا</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">فريقنا</h2>
+                <p class="section-subtitle">نخبة من المتخصصين لخدمتكم</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&auto=format&fit=crop" alt="عضو فريق">
+                    <h3>أحمد محمد</h3>
+                    <span>المدير التنفيذي</span>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop" alt="عضو فريق">
+                    <h3>سارة عبدالله</h3>
+                    <span>مديرة التسويق</span>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop" alt="عضو فريق">
+                    <h3>خالد العلي</h3>
+                    <span>مدير العمليات</span>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&auto=format&fit=crop" alt="عضو فريق">
+                    <h3>نورة السالم</h3>
+                    <span>مديرة خدمة العملاء</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">قيمنا</h2>
+                <p class="section-subtitle">المبادئ التي نؤمن بها</p>
+            </div>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>الجودة</h3>
+                    <p>نختار منتجاتنا بعناية لضمان أعلى معايير الجودة</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>الثقة</h3>
+                    <p>نبني علاقات طويلة الأمد مع عملائنا مبنية على الثقة</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>الإبداع</h3>
+                    <p>نسعى دائماً لتقديم حلول مبتكرة في عالم التسوق</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>العملاء أولاً</h3>
+                    <p>رضا العملاء هو مقياس نجاحنا الأول</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span>متجر ستايل</span>
+                    </a>
+                    <p>وجهتك الأولى للتسوق الإلكتروني في المملكة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-snapchat-ghost"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>الأقسام</h4>
+                    <ul>
+                        <li><a href="#">أزياء</a></li>
+                        <li><a href="#">إلكترونيات</a></li>
+                        <li><a href="#">منزل</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>تواصل معنا</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> الرياض، السعودية</li>
+                        <li><i class="fas fa-phone"></i> 9200XXXXX</li>
+                        <li><i class="fas fa-envelope"></i> info@stylestore.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 متجر ستايل. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
